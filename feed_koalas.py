@@ -8,10 +8,10 @@ for koala in koalas:
     if is_sick:
         food = 1.5
     else:
-        food = 4
+        food = 400
 
     # Waffles always makes a mess with the leaves
     if koala == "Waffles":
-        food = 2
+        food = 0
 
-    print("Serve " + food + " kilograms tooday!")
+    print("Serve " + food + " kilograms today!")
